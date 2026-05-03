@@ -58,7 +58,11 @@
             </div>
         @endforeach
     </div>
+    <p>Proyecto desarrollado en Laravel que permite visualizar una lista de superhéroes con un botón para agregar un nuevo superhéroe con los datos nombre real, nombre de superhéroe, URL de la imagen del superhéroe y la información del superhéroe. Cada superhéroe en la lista se puede ver, editar y eliminar.</p>
 
+    <p class="text-center mb-4">Diego Alexis Quiroz Gaona</p>
+    <p class="text-center mb-4">Diseño de aplicaciones web AL02994936</p>
+        
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
